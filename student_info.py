@@ -1,0 +1,11 @@
+name=input("enter your name")
+age=input("enter your age")
+college=input("enter your college")
+course=input("enter your course")
+percentage=input("enter your percentage")
+
+print("Hello:",name)
+print("Current age:",age)
+print("College you study:",college)
+print("Course you study:",course)
+print("Your percentage:",percentage)
